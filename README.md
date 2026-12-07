@@ -1,5 +1,8 @@
 
-# Claude Creative AI Hub
+Claude Creative AI Hub
+Write perfect code. just like Claude code. Create stunning videos. Build without limits.
+
+Powered by Claude, animation tools, AI video generation, and creative development resources.
 
 A complete collection of Claude Web skills, AI video tools,
 animation frameworks, 3D tools, voice tools and SEO resources.
